@@ -10,3 +10,26 @@ IDENTITY.md
 AGENTS.md
 HEARTBEAT.md
 
+downloads/
+tmp/
+.openclaw/
+feedback/
+proposals/
+games/
+scripts/
+贝贝数学/
+BOOTSTRAP.md
+GITHUB_TOKEN_RESET.md
+email-draft.md
+建议信-修改版.md
+建议信-最终版.md
+建议信修改意见.md
+物业投诉信-领导留言板.md
+fix-tables.sh
+split-chapters.sh
+pipe.html
+math-bones-lower.html
+math-bones-upper.html
+pre-push-check.sh
+one-begets-all-draft.md
+time-imaginary-notes.md
